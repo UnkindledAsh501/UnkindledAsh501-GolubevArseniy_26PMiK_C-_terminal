@@ -116,8 +116,7 @@ void Terminal::cmdCd(const std::string& name) {
         return;
     }
 
- .
-        Entry* entry = findInCwd(name, true);
+    Entry* entry = findInCwd(name, true);
     if (!entry) {
         std::cout << "cd: no such directory: " << name << "\n";
         return;
